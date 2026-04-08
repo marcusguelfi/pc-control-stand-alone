@@ -1,0 +1,104 @@
+{
+  "devices": [
+    {
+      "name": "Desligar PC",
+      "command": "shutdown"
+    },
+    {
+      "name": "Suspender PC",
+      "command": "sleep"
+    },
+    {
+      "name": "Reiniciar PC",
+      "command": "restart"
+    },
+    {
+      "name": "Bloquear PC",
+      "command": "lock-pc"
+    },
+    {
+      "name": "Apagar Tela",
+      "command": "monitor-off"
+    },
+    {
+      "name": "Cancelar Desligamento",
+      "command": "cancel-shutdown"
+    },
+    {
+      "name": "Desligar em 1 hora",
+      "command": "shutdown",
+      "params": {
+        "delay": 60
+      }
+    },
+    {
+      "name": "Desligar em 2 horas",
+      "command": "shutdown",
+      "params": {
+        "delay": 120
+      }
+    },
+    {
+      "name": "Modo Cinema",
+      "command": "cinema-mode"
+    },
+    {
+      "name": "Modo Console",
+      "command": "console-mode"
+    },
+    {
+      "name": "Modo Noturno",
+      "command": "night-mode"
+    },
+    {
+      "name": "Ativar Segundo Monitor",
+      "command": "dual-monitor"
+    },
+    {
+      "name": "Tela Cheia",
+      "command": "fullscreen"
+    },
+    {
+      "name": "Mutar PC",
+      "command": "mute"
+    },
+    {
+      "name": "Play/Pause",
+      "command": "media-play-pause"
+    },
+    {
+      "name": "Alterar para Fone",
+      "command": "set-audio-device",
+      "params": {
+        "device": "G435"
+      }
+    },
+    {
+      "name": "Alterar para Caixa",
+      "command": "set-audio-device",
+      "params": {
+        "device": "Echo Pop"
+      }
+    },
+    {
+      "name": "Alterar para Monitor",
+      "command": "set-audio-device",
+      "params": {
+        "device": "NVIDIA"
+      }
+    },
+    {
+      "name": "Volume do PC",
+      "command": "set-volume",
+      "type": "dimmer"
+    },
+    {
+      "name": "Dizer sim ao Claude",
+      "command": "claude-yes"
+    },
+    {
+      "name": "testt",
+      "command": "mute"
+    }
+  ]
+}

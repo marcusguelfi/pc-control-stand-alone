@@ -1,0 +1,27 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/_work/
+build/_spec/
+*.spec
+
+# Logs & runtime
+pc_control.log
+matter-status.json
+
+# Backups
+*.bak
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

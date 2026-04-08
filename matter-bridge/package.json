@@ -1,0 +1,9 @@
+{
+  "name": "matter-bridge-standalone",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "dependencies": {
+    "@matter/main": "^0.12.0"
+  }
+}
